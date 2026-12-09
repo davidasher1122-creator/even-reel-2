@@ -1,0 +1,13 @@
+venv/
+rife/
+renders/
+cache/
+last_run.txt
+last_error.txt
+install.log
+*.mov
+*.mp4
+*.png
+*.json
+__pycache__/
+.DS_Store
